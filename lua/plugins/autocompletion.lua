@@ -22,6 +22,7 @@ return { -- Autocompletion
         --    https://github.com/rafamadriz/friendly-snippets
         {
           'rafamadriz/friendly-snippets',
+	  build = false,
           config = function()
             require('luasnip.loaders.from_vscode').lazy_load()
           end,
